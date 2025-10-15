@@ -1,0 +1,7 @@
+marketing/dummy_model.py
+marketing/open_rate_model.pth
+marketing/db.sqlite3
+marketing/t5_marketing_model
+marketing/logs
+marketing/flan_t5_marketing_model
+marketing/api/distilgpt2_local
