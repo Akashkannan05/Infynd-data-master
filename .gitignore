@@ -4,4 +4,6 @@ marketing/db.sqlite3
 marketing/t5_marketing_model
 marketing/logs
 marketing/flan_t5_marketing_model
+marketing/api/nlp_model
 marketing/api/distilgpt2_local
+marketing/api/nlp_model_tokenizer
